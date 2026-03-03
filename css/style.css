@@ -1,0 +1,553 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* outline: 1px solid red; */
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+.home {
+  height: 100vh;
+  background-image: url(../images/hero\ img.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.layer {
+  background-color: rgba(0, 0, 0, 0.788); /* Black with 50% opacity */
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+}
+.container {
+  width: 90%;
+  margin: auto;
+}
+.navbar {
+  margin: 10px;
+  overflow: auto;
+  padding: 10px;
+}
+.hero {
+  color: #ff305b;
+  font-size: 27px;
+  float: left;
+  font-family: "Roboto", sans-serif;
+}
+
+.navbar .menu ul {
+  list-style: none;
+  float: right;
+}
+.navbar .menu ul li {
+  display: inline-block;
+  margin-left: 10px;
+}
+.navbar .menu ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px;
+  font-size: 16px;
+  font-weight: 200;
+  transition: color 0.3s ease;
+}
+.clr {
+  clear: both;
+}
+.navbar .menu ul li a:hover {
+  color: #ff305b;
+}
+.home-content {
+  color: white;
+  text-align: center;
+  position: absolute;
+  top: 35%;
+  left: 35%;
+  padding: 30px;
+}
+.home-content h1 {
+  font-size: 55px;
+  font-weight: 900;
+  color: #ff305b;
+}
+.home-content h4 {
+  font-size: 30px;
+  font-weight: 900;
+}
+.home-content h3 {
+  font-size: 20px;
+  font-weight: 200;
+}
+.typewriter {
+  font-size: 26px;
+  font-weight: 300;
+  color: #ffffff;
+  font-family: "Source Sans 3", sans-serif;
+  overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: 0.15em solid #ffffff; /* The typwriter cursor */
+  white-space: nowrap; /* Keeps the content on a single line */
+  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+  letter-spacing: 0.15em; /* Adjust as needed */
+  animation: typing 3.5s steps(30, end), blink-caret 0.5s step-end infinite;
+}
+
+/* The typing effect */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #ffffff;
+  }
+}
+.about {
+  margin: 30px;
+  padding: 10px;
+  height: 100vh;
+}
+.about-img {
+  margin: 20px;
+}
+.about-text {
+  margin: 20px;
+  padding-left: 40px !important;
+}
+.container-1 {
+  float: left;
+}
+.about-img .img-container {
+  width: 372px;
+  border: 8px solid #555555;
+  height: 455px;
+  border-radius: 6px;
+}
+.img {
+  position: relative;
+  top: 5%;
+  left: 8%;
+  z-index: 1;
+  overflow: hidden;
+}
+.img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+.img .img-layer {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: top 0.5s ease;
+}
+.img:hover .img-layer {
+  top: 0%;
+}
+.img .img-layer div {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+}
+.img .img-layer div i {
+  padding: 10px;
+}
+.about-text h3 {
+  font-size: 30px;
+  margin-bottom: 5px;
+  position: relative;
+  letter-spacing: 3px;
+  font-family: "Source Sans 3", sans-serif;
+}
+.about-text h3::before {
+  content: " ";
+  width: 4px;
+  height: 23px;
+  background-color: #ff305b;
+  position: absolute;
+  top: 15%;
+  left: -2%;
+}
+.about-text p {
+  color: gray;
+  line-height: 1.5;
+}
+table {
+  margin-top: 20px;
+  width: 100%;
+}
+table td {
+  padding: 8px;
+  color: gray;
+}
+table td span {
+  font-weight: 500;
+  color: black;
+}
+.about-btns .btn button {
+  color: white;
+  background-color: #ff305b;
+  border: none;
+  padding: 15px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  margin: 15px;
+  transition: background-color 0.5s ease;
+  cursor: pointer;
+}
+.about-btns .btn button:hover {
+  background-color: #ec2403;
+}
+.services {
+  background-color: #f1f1f1;
+  height: 70vh;
+  padding: 30px;
+}
+h2 {
+  text-align: center;
+  font-size: 50px;
+  margin: 20px;
+  padding: 10px;
+  color: #333333;
+  position: relative;
+}
+h2::after {
+  content: " ";
+  width: 150px;
+  height: 1px;
+  background-color: #ff305b;
+  position: absolute;
+  bottom: -20%;
+  left: 43%;
+}
+h2::before {
+  content: " ";
+  width: 100px;
+  height: 15px;
+  border-top: 1px solid #ff305b;
+  border-bottom: 1px solid #ff305b;
+  position: absolute;
+  bottom: -30%;
+  left: 45%;
+}
+.services-content {
+  float: left;
+  width: 25%;
+  margin-top: 10px;
+}
+.services-content .service:hover {
+  background-color: #ffffff;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+}
+.services-content .service {
+  margin: 15px;
+  padding: 15px;
+  color: gray;
+  transition: all 0.5s ease;
+}
+.services-content .service .icon {
+  align-items: center;
+  color: #ff305b;
+  width: 30%;
+  margin: auto;
+  margin: 15px;
+}
+.services-content .service .icon i {
+  font-size: 30px;
+  align-items: center;
+  transition: all 0.5s ease;
+}
+.services-content .service .icon i:hover {
+  transform: scale(1.5);
+}
+.services-content .service p {
+  font-size: 16px;
+  margin-top: 10px;
+}
+.portfolio {
+  margin: 20px;
+}
+.portfolio .portfolio-content {
+  width: 45%;
+  margin: auto;
+}
+.portfolio .portfolio-content span {
+  font-size: 18px;
+  margin: 10px;
+  padding: 10px;
+  float: left;
+  font-weight: 400;
+}
+.portfolio-photos {
+  margin: 10px;
+  padding: 10px;
+}
+.portfolio-photos .photo {
+  float: left;
+  width: 30%;
+}
+.portfolio-photos .photo img {
+  width: 100%;
+  height: 100%;
+  transition: all 0.5s ease;
+}
+.photo-cover {
+  margin: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.photo:hover .photo-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  transition: all 0.5s ease;
+}
+
+.statistics {
+  background-color: #f1f1f1;
+  padding: 40px;
+}
+
+.statistics .container .item {
+  display: inline-block;
+  width: 280px;
+  text-align: center;
+}
+.statistics .container .item .item-icon {
+  font-size: 30px;
+  color: #ff305b;
+  margin-bottom: 10px;
+}
+.statistics .container .item .item-number {
+  font-weight: 600;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.statistics .container .item .item-content {
+  font-size: 16px;
+  color: gray;
+}
+.testimonial {
+  margin: 20px;
+}
+.client {
+  width: 70%;
+  height: 270px;
+  margin: 70px auto;
+  padding: 30px;
+  background-color: #f1f1f1;
+  position: relative;
+  border-radius: 10px;
+}
+.client .border {
+  border-color: #ff305b transparent transparent #ff305b;
+  border-style: solid;
+  border-width: 100px;
+  width: 0;
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0%;
+  border-radius: 10px 0px 0px 0px;
+}
+.client .client-img {
+  
+  width: 135px;
+  position: absolute;
+  z-index: 2;
+  top: 19%;
+  left: 7%;
+}
+.client .client-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.client .client-content {
+  width: 90%;
+  float: left;
+  margin-left: 10%;
+  align-items: center;
+  padding-left: 150px;
+  color: #777777;
+  font-family: "Source Sans 3", sans-serif;
+}
+
+.client .client-content h3 {
+  color: #333333;
+  font-weight: 600;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+.client .client-content .location a {
+  text-decoration: none;
+  font-size: 15px;
+  color: #777777;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.client .client-content p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  font-weight: 400;
+  font-family: "Roboto", sans-serif;
+}
+#starts {
+  color: #f1c30d;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.blog {
+  padding: 40px;
+  background-color: #f1f1f1;
+}
+.blog .blog-content {
+  margin: 20px 0;
+}
+.blog .blog-content .blog-1 {
+  width: 33.3%;
+  float: left;
+}
+.blog-1 .blog-container {
+  margin: 15px;
+  background-color: white;
+}
+.blog-container .blog-img {
+  width: 100%;
+}
+.blog-container .blog-img img {
+  width: 100%;
+  height: 100%;
+}
+.blog-container .blog-text {
+  margin: 10px;
+}
+.blog-text p {
+  color: #555555;
+  font-weight: 400;
+  font-size: 16px;
+  margin: 10px 0;
+}
+.blog-text h3 {
+  font-size: 24px;
+  font-weight: 500;
+}
+.blog-text h3 a {
+  text-decoration: none;
+  color: black;
+  transition: color 0.3s ease;
+}
+.blog-text h3 a:hover,
+.blog-text .blog-btn button:hover {
+  color: #ff305b;
+}
+
+.blog-text .blog-btn button {
+  border: none;
+  background-color: #ffffff;
+  font-size: 17px;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+.contact {
+  margin: 30px 0;
+}
+.contact .contact-form {
+  margin: 40px 0;
+  text-align: center;
+}
+.contact-form .section-1,
+.contact-form .section-2,
+.contact-form .section-3 {
+  margin: 15px 0;
+}
+#name {
+  margin-right: 10px;
+}
+.contact-form .section-1 input {
+  width: 30%;
+  padding: 10px;
+}
+.contact-form .section-2 input,
+.section-3 textarea {
+  width: 61%;
+  padding: 10px;
+}
+.section-3 textarea {
+  width: 61%;
+  height: 200px;
+  resize: both;
+}
+.contact .container .contact-form .contact-btn {
+  margin: 20px 0;
+  text-align: left;
+  padding-left: 233px;
+}
+.contact .container .contact-form .contact-btn button {
+  background-color: #ff305b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 13px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.contact .container .contact-form .contact-btn button:hover {
+  background-color: #ec2403;
+}
+.footer {
+  background-color: #333333;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+.footer-content .footer-icons {
+  margin: 20px 0;
+}
+.footer-content .footer-icons a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+.footer-content .footer-text a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer-content .footer-icons a:hover,
+.footer-content .footer-text a:hover {
+  color: #ff305b;
+}
